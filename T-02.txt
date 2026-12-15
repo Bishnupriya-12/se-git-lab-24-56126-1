@@ -1,0 +1,10 @@
+Card: T-02
+
+User Story:
+As a Guest (Visitor),
+I want to read what MindCare is and what it does not do,
+So that I know it supports wellbeing and does not diagnose or prescribe.
+
+Acceptance Criteria:
+- About page states the purpose of MindCare.
+- About page clearly says it is not a medical diagnosis.
