@@ -1,0 +1,10 @@
+Card: T-01
+
+User Story:
+As a Guest (Visitor),
+I want to see emergency helpline numbers without logging in,
+So that I can reach urgent help even before I create an account.
+
+Acceptance Criteria:
+- Helpline numbers are visible on the home page for everyone.
+- Helpline numbers work on mobile and desktop.
